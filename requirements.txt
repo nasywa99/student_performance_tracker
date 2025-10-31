@@ -1,0 +1,12 @@
+rich
+# Jika nanti ekspor HTML pakai pandas
+pandas>=2.0.0
+
+# Jika ingin CLI (perintah python -m tracker)
+click>=8.0.0
+
+# Untuk penanganan path/file modern
+pathlib  # (bawaan Python 3.4+, tapi tetap dicantumkan)
+
+# Jika ingin menambahkan format warna pada terminal (opsional)
+colorama>=0.4.6
